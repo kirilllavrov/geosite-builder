@@ -1,6 +1,8 @@
 # Auto-generated category: ads
 # Generated: 2026-12-15T19:29:38+00:00
 
-include:adguard
+include:hagezi
 include:collection
 include:hagezi
+include:ads/hagezi
+include:ads/adguard
